@@ -1,8 +1,7 @@
 ---
-title: 'Agent Resource Discovery (ARD): Sixty-Two Companies Declared An OpenAPI. They
-  Spelled It Eleven Ways.'
-link: http://apievangelist.com/2026/09/14/sixty-two-companies-declared-an-openapi-they-spelled-it-eleven-ways/
-published: '2026-09-14'
+title: APIs.io Provides Discovery-Grade Artifacts
+link: http://apievangelist.com/2026/09/26/apis-io-provides-discovery-grade-artifacts/
+published: '2026-09-26'
 provider: api-evangelist
 repo: https://github.com/api-evangelist/api-evangelist
 domain: apievangelist.com
